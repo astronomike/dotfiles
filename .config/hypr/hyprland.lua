@@ -105,6 +105,7 @@ hl.config({
     input = {
         kb_layout = "us",
         -- kb_options = "caps:swapescape", -- currently handled by keyd, with other kb things
+		kb_options = "compose:ralt",
         follow_mouse = 1,
         sensitivity = 0,
         numlock_by_default = true,
@@ -186,7 +187,7 @@ hl.config({
     gestures = {
         workspace_swipe_forever = false,
         workspace_swipe_create_new = true,
-        workspace_swipe_use_r = true,
+        workspace_swipe_use_r = false,
     },
     binds = {
         allow_workspace_cycles = true,
@@ -320,6 +321,7 @@ hl.window_rule({ name = "vb_rounding", match = { title = "(.*)(Oracle VirtualBox
 hl.window_rule({ name = "sg_opaque", match = { class = "(.*)(SourceGit)(.*)" }, opaque = true })
 hl.window_rule({ name = "sg_shadow", match = { class = "(.*)(SourceGit)(.*)" }, no_shadow = true })
 hl.window_rule({ name = "sg_blur", match = { class = "(.*)(SourceGit)(.*)" }, no_blur = true })
+hl.window_rule({ name = "git_gui", match = { class = "(.*)(Git-gui)(.*)" }, float = false })
 
 -- File pickers
 hl.window_rule({ name = "save_float", match = { title = "^Save(.*)$" }, float = true })
