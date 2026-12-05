@@ -296,6 +296,14 @@ hl.window_rule({ name = "zotero_settings", match = { title = "(.*)(Zotero Settin
 hl.window_rule({ name = "zotero_rounding", match = { class = "^Zotero" }, rounding = 13 })
 hl.window_rule({ name = "copyq_float", match = { title = "(.*)(CopyQ)" }, float = true })
 hl.window_rule({ name = "copyq_size", match = { title = "(.*)(CopyQ)" }, size = {"(monitor_w*0.5)", "(monitor_h*0.5)"} })
+hl.window_rule({
+    match = { class = "^Kodi$" },       -- Matches the Kodi application window
+    float = false,                       -- Force Kodi to float instead of tiling
+    decorate = false,                   -- Completely hides borders, shadows, and titles
+    keep_aspect_ratio = true,           -- Prevents video distortion during manual resizing
+    dim_around = false,                 -- Prevents desktop dimming behavior if undesired
+})
+
 
 -- note Zoom for wayland, zoom for xwayland
 -- Zoom stupid popup fix

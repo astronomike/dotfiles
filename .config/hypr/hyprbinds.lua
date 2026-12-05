@@ -150,6 +150,18 @@ hl.bind(qs.mainMod .. " + SHIFT + mouse_up", hl.dsp.focus({ direction = "l"}))
 hl.bind(qs.mainMod .. " + SHIFT + mouse_down", hl.dsp.focus({ direction = "r"}))
 hl.bind(qs.mainMod .. " + space", hl.dsp.window.cycle_next({ }))
 hl.bind(qs.mainMod .. " + space", hl.dsp.window.alter_zorder({ mode = "top" }))
+hl.bind(
+    qs.mainMod .. " + GRAVE",
+    function()
+        local cmp = function(a,b) return a.focus_history_id < b.focus_history_id end
+        local windows_in_ws = hl.get_windows({workspace=hl.get_active_workspace()})
+        table.sort( windows_in_ws, cmp )
+        if #windows_in_ws > 1 then
+            hl.dispatch ( hl.dsp.focus({ window = windows_in_ws[2]}) )
+        end
+    end, 
+	{ description = "Change to most previously focused window inside this workspace" }
+)
 
 -- Window "bookmarks", for quick setting and switching 
 local bookmarked_win = nil

@@ -39,6 +39,7 @@ function zvm_after_init() {
 # aliases
 source ~/.zsh_alias_ssh
 alias rsync-copy='rsync -avPxH --no-g'
+alias killkodi='killall -9 kodi.bin'
 alias ls='ls --color=auto'
 alias qconfig="$EDITOR $HOME/.config/qtile/config.py"
 alias hconfig="$EDITOR $HOME/.config/hypr/hyprland.lua"

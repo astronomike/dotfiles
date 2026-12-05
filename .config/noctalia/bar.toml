@@ -1,6 +1,6 @@
 [widget.launcher]
-glyph = "\uf303" # unicode not working for some reason
-custom_image = "/home/michael/.config/noctalia/icons8-arch-linux.svg"
+show_glyph = false
+custom_label = "" # unicodes not working for some reason, just use glyph here
 font_family = "Ubuntu Nerd Font"
 scale = 1.5
 icon_color = "#1793d1"
