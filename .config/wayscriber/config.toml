@@ -1,0 +1,15 @@
+[keybindings]
+select_selection_tool = ["S"]
+select_pen_tool = ["P"]
+select_live_shape_tool = ["/"]
+select_marker_tool = ["H"]
+select_step_marker_tool = []
+select_eraser_tool = ["E"]
+set_color_pink = []
+clear_canvas = ["C"]
+delete_selection = ["D"]
+toggle_toolbar = ["F9", "Ctrl+M"]
+
+
+[ui.toolbar]
+idle_fade = false
